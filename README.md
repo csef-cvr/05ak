@@ -1,13 +1,2 @@
-"# 05ak" 
-akjsbajba
-abjbbb kasjlda
-nasbdhj baj'
-
-khshada
- jbsbda
- anskjdkas
-
-
- ajdabdajbadk biasdb askljaskjdba
- jihdasdaos [ idanwbashdal;
- jlklsjdolksadasd
+#link 
+https://csef-cvr.github.io/05ak/
