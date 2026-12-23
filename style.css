@@ -1,0 +1,8 @@
+.main-box {
+  background-color: cyan;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: black;
+  flex-direction: column;
+}
